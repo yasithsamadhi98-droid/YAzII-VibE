@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>YAzII VibE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: black;
+    color: white;
+}
+
+/* ENTER PAGE */
+#enter-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: radial-gradient(circle, #111, #000);
+}
+
+#enter-page h1 {
+    font-size: 60px;
+    letter-spacing: 5px;
+    color: #ff004f;
+    text-shadow: 0 0 20px #ff004f;
+}
+
+.enter-btn {
+    margin-top: 30px;
+    padding: 15px 50px;
+    font-size: 20px;
+    border: none;
+    background: #ff004f;
+    color: black;
+    cursor: pointer;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+.enter-btn:hover {
+    background: black;
+    color: #ff004f;
+    box-shadow: 0 0 20px #ff004f;
+}
+
+/* MAIN SITE */
+#main-site {
+    display: none;
+}
+
+header {
+    padding: 30px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+}
+
+header h1 {
+    color: #ff004f;
+    font-size: 40px;
+    letter-spacing: 4px;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: #111;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-left: 4px solid #ff004f;
+}
+
+.card h2 {
+    color: #ff004f;
+}
+
+.price {
+    color: #00ffcc;
+    font-size: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #222;
+    color: #666;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    #enter-page h1 {
+        font-size: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ENTER PAGE -->
+<div id="enter-page">
+    <h1>YAzII VibE</h1>
+    <button class="enter-btn" onclick="enterSite()">ENTER</button>
+</div>
+
+<!-- MAIN SITE -->
+<div id="main-site">
+
+<header>
+    <h1>YAzII VibE</h1>
+    <p>Rap Lyrics • Video Editing • Underground Culture</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>🎤 Rap Lyrics</h2>
+        <p>Custom Sinhala / English rap lyrics for artists.</p>
+        <p class="price">Starting from LKR 2,000</p>
+    </div>
+<div class="card"
+<h2><b> Web Developer</b></h2>
+<p>Html/java/css/c++</p>
+<p class="price">Starting from LKR 6,000</p>
+</div>
+
+    <div class="card">
+        <h2>🎬 Video Editing</h2>
+        <p>Rap music videos, reels, shorts & visuals.</p>
+        <p class="price">Starting from LKR 5,000</p>
+    </div>
+
+    <div class="card">
+        <h2>📩 Contact</h2>
+        <p>WhatsApp: +94722561566</p>
+        <p>Email: yasithsamadhi98@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 YAzII VibE | All Rights Reserved
+</footer>
+
+</div>
+
+<script>
+function enterSite() {
+    document.getElementById("enter-page").style.display = "none";
+    document.getElementById("main-site").style.display = "block";
+}
+</script>
+
+</body>
+</html>
+
